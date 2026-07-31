@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; background:#f5ead8; color:#201e1d; font-family:'Figtree',system-ui,sans-serif; }
+    a { color:#8c491a; text-decoration:none; }
+    a:hover { color:#b2622d; }
+    ::selection { background:rgba(198,113,57,0.3); }
+    :focus-visible { outline:2px solid #c67139; outline-offset:2px; }
+    input, textarea { font-family:'Figtree',system-ui,sans-serif; }
+    @keyframes floatSlow { 0%,100%{ transform:translateY(0px);} 50%{ transform:translateY(-10px);} }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div style="background:#f5ead8;overflow:hidden">
+
+  <!-- NAV -->
+  <nav style="display:flex;align-items:center;gap:35px;padding:22px 64px;position:sticky;top:0;background:rgba(245,234,216,0.92);backdrop-filter:blur(6px);z-index:50;border-bottom:1px solid rgba(32,30,29,0.08)">
+    <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:24px;margin-right:auto;color:#201e1d">quway</div>
+    <a href="#destinations" style="font-size:15px;color:#201e1d">Destinations</a>
+    <a href="#how" style="font-size:15px;color:#201e1d">How it works</a>
+    <a href="#services" style="font-size:15px;color:#201e1d">Services</a>
+    <a href="#faq" style="font-size:15px;color:#201e1d">FAQ</a>
+    <a href="Quway Client Portal.dc.html" style="font-size:15px;color:#201e1d">Client login</a>
+    <a href="#start" style="display:inline-flex;align-items:center;font-family:'Caprasimo',system-ui,sans-serif;font-size:14px;color:#f5ead8;background:#c67139;padding:11px 24px;border-radius:999px;box-shadow:0 3px 10px rgba(46,43,37,0.16)">Get started</a>
+  </nav>
+
+  <!-- HERO -->
+  <section style="display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;padding:72px 64px 96px;max-width:1440px;margin:0 auto">
+    <div>
+      <div style="display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:6px 14px;border-radius:999px;background:#e1eecc;color:#3d472b;margin-bottom:24px">Now live in Bolivia</div>
+      <h1 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-0.02em;margin:0 0 22px;max-width:620px">Bolivia, made easy for remote workers</h1>
+      <p style="font-size:19px;line-height:1.6;color:rgba(32,30,29,0.75);max-width:520px;margin:0 0 8px">Coworking, housing, visas and reliable internet &mdash; sorted before you land in La Paz, Copacabana or Lake Titicaca. One local team, one plan built around you.</p>
+      <p style="font-size:14px;color:rgba(32,30,29,0.55);max-width:520px;margin:0 0 34px;font-style:italic">Bolivia sin complicaciones para nómadas digitales.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="#start" style="font-family:'Caprasimo',system-ui,sans-serif;font-size:15px;color:#f5ead8;background:#c67139;padding:15px 30px;border-radius:999px;box-shadow:0 3px 10px rgba(46,43,37,0.16);display:inline-flex;align-items:center;gap:8px">Get started</a>
+        <a href="#call" style="font-family:'Caprasimo',system-ui,sans-serif;font-size:15px;color:#201e1d;background:transparent;border:1px solid rgba(32,30,29,0.18);padding:15px 30px;border-radius:999px;display:inline-flex;align-items:center;gap:8px">Book a call</a>
+      </div>
+      <div style="display:flex;gap:32px;margin-top:48px">
+        <div><div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:26px;color:#8c491a">3</div><div style="font-size:13px;color:rgba(32,30,29,0.6)">base cities covered</div></div>
+        <div><div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:26px;color:#8c491a">72h</div><div style="font-size:13px;color:rgba(32,30,29,0.6)">avg. setup turnaround</div></div>
+        <div><div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:26px;color:#8c491a">Starlink</div><div style="font-size:13px;color:rgba(32,30,29,0.6)">internet, anywhere</div></div>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div style="position:absolute;width:220px;height:220px;border-radius:50%;background:#e1eecc;top:-40px;right:-30px;z-index:0;filter:blur(2px)"></div>
+      <div style="position:relative;width:100%;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 12px 32px rgba(46,43,37,0.22);filter:saturate(0.6) contrast(0.85) brightness(1.1);z-index:1">
+        <image-slot id="hero-photo" shape="rect" placeholder="Nomad working, La Paz rooftop coworking view" src="./images/IMG%204.jpg"></image-slot>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" style="padding:96px 64px;max-width:1440px;margin:0 auto">
+    <div style="max-width:560px;margin:0 auto 56px;text-align:center">
+      <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a;margin-bottom:10px">How it works</div>
+      <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:36px;margin:0">From "thinking about Bolivia" to settled in, in three steps</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
+      <div style="background:#ebddc5;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:12px">
+        <div style="width:44px;height:44px;border-radius:50%;background:#c67139;color:#f5ead8;display:flex;align-items:center;justify-content:center;font-family:'Caprasimo',system-ui,sans-serif;font-size:18px">1</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Tell us your plans</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55">Dates, budget and where in Bolivia you're headed &mdash; a two-minute form, no jargon.</div>
+      </div>
+      <div style="background:#ebddc5;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:12px">
+        <div style="width:44px;height:44px;border-radius:50%;background:#c67139;color:#f5ead8;display:flex;align-items:center;justify-content:center;font-family:'Caprasimo',system-ui,sans-serif;font-size:18px">2</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Get a tailored plan</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55">A local specialist calls you back with housing, visa and connectivity options matched to your stay.</div>
+      </div>
+      <div style="background:#ebddc5;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:12px">
+        <div style="width:44px;height:44px;border-radius:50%;background:#c67139;color:#f5ead8;display:flex;align-items:center;justify-content:center;font-family:'Caprasimo',system-ui,sans-serif;font-size:18px">3</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Land, and go</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55">Keys, SIM and Starlink waiting on arrival. Our team stays on call for the whole trip.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="padding:96px 64px;max-width:1440px;margin:0 auto">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px;flex-wrap:wrap">
+      <div style="max-width:520px">
+        <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a;margin-bottom:10px">What we set up</div>
+        <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:36px;margin:0">Everything a nomad base needs, in one place</h2>
+      </div>
+      <div style="font-size:14px;color:rgba(32,30,29,0.6);max-width:340px">Servicios pensados para quienes trabajan mientras viajan.</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+      <div style="background:#ebddc5;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:10px">
+        <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a">Workspace</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Coworking passes</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55;flex:1">Day, week or month access across our partner spaces in La Paz, Copacabana and Lake Titicaca.</div>
+      </div>
+      <div style="background:#ebddc5;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:10px">
+        <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a">Stay</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Housing</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55;flex:1">Vetted short and mid-term rentals, matched to your budget and neighborhood preference.</div>
+      </div>
+      <div style="background:#ebddc5;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:10px">
+        <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a">Paperwork</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Visa help</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55;flex:1">Guidance and document prep for entry, extensions and longer stays &mdash; no embassy line guesswork.</div>
+      </div>
+      <div style="background:#ebddc5;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:10px">
+        <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a">Connectivity</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Starlink rental</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55;flex:1">Rent a Starlink kit for reliable internet at remote basecamps, delivered and set up for you.</div>
+      </div>
+      <div style="background:#ebddc5;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:10px">
+        <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a">Adventure</div>
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px">Travel experiences</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.55;flex:1">Curated trips to the Salar de Uyuni, Lake Titicaca and beyond, built around your work schedule.</div>
+      </div>
+      <div style="background:#c67139;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:10px;justify-content:space-between">
+        <div>
+          <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,234,216,0.8)">Not sure where to start?</div>
+          <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px;color:#f5ead8;margin-top:6px">Get a tailored plan</div>
+        </div>
+        <a href="#start" style="font-size:14px;color:#f5ead8;display:inline-flex;align-items:center;gap:6px">Fill the intake form &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" style="padding:96px 64px;max-width:1440px;margin:0 auto">
+    <div style="max-width:560px;margin:0 auto 44px;text-align:center">
+      <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a;margin-bottom:10px">Base locations</div>
+      <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:36px;margin:0">Three bases, one Bolivia</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5">
+        <div style="aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+          <image-slot id="dest-lapaz" shape="rect" placeholder="La Paz cityscape, Illimani backdrop" src="./images/IMG%201.jpg"></image-slot>
+        </div>
+        <div style="padding:22px 24px 26px">
+          <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px;margin-bottom:6px">La Paz</div>
+          <div style="font-size:13px;color:rgba(32,30,29,0.7);line-height:1.5">The capital base &mdash; fast coworking, the widest housing pool, and easy onward travel.</div>
+        </div>
+      </div>
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5">
+        <div style="aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+          <image-slot id="dest-copacabana" shape="rect" placeholder="Copacabana lakeside town" src="./images/IMG%206.jpg"></image-slot>
+        </div>
+        <div style="padding:22px 24px 26px">
+          <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px;margin-bottom:6px">Copacabana</div>
+          <div style="font-size:13px;color:rgba(32,30,29,0.7);line-height:1.5">Slow mornings on the water &mdash; quiet housing, Starlink basecamps, weekend boat trips.</div>
+        </div>
+      </div>
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5">
+        <div style="aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+          <image-slot id="dest-titicaca" shape="rect" placeholder="Lake Titicaca shoreline, Isla del Sol" src="./images/IMG%207.jpg"></image-slot>
+        </div>
+        <div style="padding:22px 24px 26px">
+          <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:19px;margin-bottom:6px">Lake Titicaca</div>
+          <div style="font-size:13px;color:rgba(32,30,29,0.7);line-height:1.5">Isla del Sol and beyond &mdash; the pick for long stays that mix remote work with real disconnection.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section style="padding:0 64px 96px;max-width:1440px;margin:0 auto">
+    <div style="max-width:560px;margin:0 auto 44px;text-align:center">
+      <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a;margin-bottom:10px">The vibe</div>
+      <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:36px;margin:0 0 10px">Bolivia, beyond the to-do list</h2>
+      <p style="font-size:14px;color:rgba(32,30,29,0.6);font-style:italic;margin:0">La Bolivia que vas a vivir cuando cierres la laptop.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5;aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+        <img src="./images/IMG%202.jpg" alt="Brass band playing on a colonial balcony" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5;aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+        <img src="./images/IMG%205.jpg" alt="Made in Bolivia neon sign" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5;aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+        <img src="./images/IMG%2010.jpg" alt="Traditional Bolivian dish with edible flowers" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+      <div style="border-radius:32px;overflow:hidden;background:#ebddc5;aspect-ratio:4/5;filter:saturate(0.6) contrast(0.85) brightness(1.1)">
+        <img src="./images/IMG%203.jpg" alt="La Paz skyline at dusk" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding:96px 64px;max-width:960px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:44px">
+      <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8c491a;margin-bottom:10px">FAQ</div>
+      <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:36px;margin:0">Good to know</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:1px;background:rgba(32,30,29,0.1);border-radius:20px;overflow:hidden">
+      <div style="background:#f5ead8;padding:24px 28px">
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:16px;margin-bottom:8px">How fast can I get set up?</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.6">Most plans are ready within 72 hours once we have your dates and preferences &mdash; sooner if you're flexible on housing.</div>
+      </div>
+      <div style="background:#f5ead8;padding:24px 28px">
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:16px;margin-bottom:8px">Do I need a visa before I arrive?</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.6">Depends on your passport and stay length. We flag exactly what you need and help prep documents ahead of time.</div>
+      </div>
+      <div style="background:#f5ead8;padding:24px 28px">
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:16px;margin-bottom:8px">What if my base doesn't have reliable internet?</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.6">That's what the Starlink rental is for &mdash; we deliver and set it up before you arrive, anywhere in our coverage.</div>
+      </div>
+      <div style="background:#f5ead8;padding:24px 28px">
+        <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:16px;margin-bottom:8px">Can I just book a call instead of filling the form?</div>
+        <div style="font-size:14px;color:rgba(32,30,29,0.75);line-height:1.6">Yes &mdash; either works. The form gets you a tailored plan faster; a call is better if you'd rather talk it through.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- START / FORM -->
+  <section id="start" style="padding:96px 64px;max-width:1440px;margin:0 auto">
+    <div style="background:#201e1d;border-radius:40px;padding:64px;display:grid;grid-template-columns:1fr 1fr;gap:56px;position:relative;overflow:hidden">
+      <div style="position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(122,138,94,0.25);top:-100px;left:-80px"></div>
+      <div style="position:relative;z-index:1">
+        <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#aebf92;margin-bottom:14px">Get started</div>
+        <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:38px;color:#f5ead8;margin:0 0 16px;line-height:1.1">Tell us about your trip, we'll build the plan</h2>
+        <p style="font-size:15px;color:rgba(245,234,216,0.7);line-height:1.6;max-width:400px;margin:0 0 28px">A specialist reviews every form personally and follows up within one business day &mdash; or skip ahead and book a call directly.</p>
+        <a id="call" href="#" style="display:inline-flex;align-items:center;gap:8px;font-family:'Caprasimo',system-ui,sans-serif;font-size:14px;color:#201e1d;background:#f5ead8;padding:13px 26px;border-radius:999px">Book a call instead</a>
+      </div>
+      <form style="position:relative;z-index:1;background:#f5ead8;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px" onsubmit="return false">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div>
+            <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">First name</label>
+            <input type="text" placeholder="Alex" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box">
+          </div>
+          <div>
+            <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">Email</label>
+            <input type="email" placeholder="you@email.com" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box">
+          </div>
+        </div>
+        <div>
+          <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">Where in Bolivia?</label>
+          <select style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box;color:#201e1d">
+            <option>La Paz</option>
+            <option>Copacabana</option>
+            <option>Lake Titicaca</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div>
+          <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">What do you need?</label>
+          <textarea placeholder="Coworking, housing, visa help, Starlink..." style="width:100%;min-height:70px;padding:10px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:20px;box-sizing:border-box;resize:vertical"></textarea>
+        </div>
+        <button type="submit" style="margin-top:4px;font-family:'Caprasimo',system-ui,sans-serif;font-size:15px;color:#f5ead8;background:#c67139;border:none;padding:14px;border-radius:999px;cursor:pointer">Get my tailored plan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding:48px 64px;max-width:1440px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;border-top:1px solid rgba(32,30,29,0.1)">
+    <div style="font-family:'Caprasimo',system-ui,sans-serif;font-size:18px">quway</div>
+    <div style="font-size:13px;color:rgba(32,30,29,0.55)">&copy; 2026 Quway. Based in La Paz, Bolivia.</div>
+    <div style="display:flex;gap:20px">
+      <a href="#" style="font-size:13px;color:rgba(32,30,29,0.6)">Instagram</a>
+      <a href="#" style="font-size:13px;color:rgba(32,30,29,0.6)">WhatsApp</a>
+      <a href="#" style="font-size:13px;color:rgba(32,30,29,0.6)">Contact</a>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+</body>
+</html>
