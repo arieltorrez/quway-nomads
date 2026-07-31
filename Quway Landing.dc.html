@@ -225,22 +225,26 @@
         <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#aebf92;margin-bottom:14px">Get started</div>
         <h2 style="font-family:'Caprasimo',system-ui,sans-serif;font-weight:400;font-size:38px;color:#f5ead8;margin:0 0 16px;line-height:1.1">Tell us about your trip, we'll build the plan</h2>
         <p style="font-size:15px;color:rgba(245,234,216,0.7);line-height:1.6;max-width:400px;margin:0 0 28px">A specialist reviews every form personally and follows up within one business day &mdash; or skip ahead and book a call directly.</p>
-        <a id="call" href="#" style="display:inline-flex;align-items:center;gap:8px;font-family:'Caprasimo',system-ui,sans-serif;font-size:14px;color:#201e1d;background:#f5ead8;padding:13px 26px;border-radius:999px">Book a call instead</a>
+        <a id="call" href="mailto:ariel.torrez@quwaytravel.com?subject=Quiero%20agendar%20una%20llamada%20-%20Quway&amp;body=Hola%20Ariel%2C%0D%0A%0D%0AMe%20gustar%C3%ADa%20agendar%20una%20llamada%20para%20hablar%20sobre%20mi%20viaje%20a%20Bolivia.%0D%0A%0D%0AFechas%3A%20%0D%0ADestino%3A%20%0D%0A%0D%0AGracias%21" style="display:inline-flex;align-items:center;gap:8px;font-family:'Caprasimo',system-ui,sans-serif;font-size:14px;color:#201e1d;background:#f5ead8;padding:13px 26px;border-radius:999px">Book a call instead</a>
       </div>
-      <form style="position:relative;z-index:1;background:#f5ead8;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px" onsubmit="return false">
+      <form action="https://formsubmit.co/ariel.torrez@quwaytravel.com" method="POST" style="position:relative;z-index:1;background:#f5ead8;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px">
+        <input type="hidden" name="_subject" value="New Quway lead">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
           <div>
             <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">First name</label>
-            <input type="text" placeholder="Alex" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box">
+            <input type="text" name="name" required placeholder="Alex" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box">
           </div>
           <div>
             <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">Email</label>
-            <input type="email" placeholder="you@email.com" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box">
+            <input type="email" name="email" required placeholder="you@email.com" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box">
           </div>
         </div>
         <div>
           <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">Where in Bolivia?</label>
-          <select style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box;color:#201e1d">
+          <select name="destination" style="width:100%;min-height:40px;padding:8px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:999px;box-sizing:border-box;color:#201e1d">
             <option>La Paz</option>
             <option>Copacabana</option>
             <option>Lake Titicaca</option>
@@ -249,7 +253,7 @@
         </div>
         <div>
           <label style="display:block;font-size:12px;margin-bottom:5px;color:rgba(32,30,29,0.7)">What do you need?</label>
-          <textarea placeholder="Coworking, housing, visa help, Starlink..." style="width:100%;min-height:70px;padding:10px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:20px;box-sizing:border-box;resize:vertical"></textarea>
+          <textarea name="message" placeholder="Coworking, housing, visa help, Starlink..." style="width:100%;min-height:70px;padding:10px 14px;font-size:14px;background:#ebddc5;border:1px solid rgba(32,30,29,0.16);border-radius:20px;box-sizing:border-box;resize:vertical"></textarea>
         </div>
         <button type="submit" style="margin-top:4px;font-family:'Caprasimo',system-ui,sans-serif;font-size:15px;color:#f5ead8;background:#c67139;border:none;padding:14px;border-radius:999px;cursor:pointer">Get my tailored plan</button>
       </form>
